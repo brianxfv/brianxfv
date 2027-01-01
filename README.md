@@ -1,6 +1,6 @@
 <a href="https://github.com/brianxfv">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brianxfv/brianxfv/main/assets/profile/dark_mode-b5e70da20374.svg">
-    <img alt="Perfil de Brian Gimenez en formato terminal con retrato ASCII y estadísticas dinámicas de GitHub" src="https://raw.githubusercontent.com/brianxfv/brianxfv/main/assets/profile/light_mode-b5e70da20374.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brianxfv/brianxfv/main/assets/profile/dark_mode-fa185d7d0586.svg">
+    <img alt="Perfil de Brian Gimenez en formato terminal con retrato ASCII y estadísticas dinámicas de GitHub" src="https://raw.githubusercontent.com/brianxfv/brianxfv/main/assets/profile/light_mode-fa185d7d0586.svg">
   </picture>
 </a>
